@@ -1,0 +1,6 @@
+key,value,description
+"freshness_days","90","Ignore signals older than this many days."
+"list_size","10","Maximum number of firms in the weekly Top ten list."
+"min_score","40","Minimum score required to enter the Top ten list (never pad)."
+"ai_enabled","true","Use Gemini for why-now scoring and draft notes (false uses rule fallback)."
+"opt_out_handling","strict","Exclude any firm flagged opt_out or present in Opt out list."
